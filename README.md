@@ -1,5 +1,18 @@
 # swingverse
 
+## Gameplay gallery
+
+Five frames from the [creator’s gameplay trailer](https://x.com/earthtojake/status/2131870709098107222).
+
+<a href="swingverse-03.jpg"><img src="swingverse-03.jpg" width="48%" alt="Diving above the city"></a>
+<a href="swingverse-07.jpg"><img src="swingverse-07.jpg" width="48%" alt="Swinging through a neon avenue"></a>
+<a href="swingverse-12.jpg"><img src="swingverse-12.jpg" width="48%" alt="Passing the bridge towers"></a>
+<a href="swingverse-17.jpg"><img src="swingverse-17.jpg" width="48%" alt="Threading the downtown rooftops"></a>
+<a href="swingverse-23.jpg"><img src="swingverse-23.jpg" width="48%" alt="Swinging into the sunset"></a>
+
+The playable link below opens the original deployment. A self-hosted build requires the Worker and the separately licensed character assets described below.
+
+
 **[Play it in your browser: swingverse.app](https://swingverse.app/)**
 
 An open-world, third-person rope-swinging game in a painterly Brooklyn at dusk. Swing between towers, dive down avenues, climb walls, ride the trains, ferries and aerial tram, and race the clock from the summit through checkpoints of light, round the city and across the bridge. The whole city is built in code and painted by custom shaders in Three.js.
