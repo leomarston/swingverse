@@ -1,5 +1,7 @@
 # swingverse
 
+**[▶ Play Swingverse](https://swingverse.app/)** (original live game)
+
 ## Gameplay gallery
 
 Five frames from the [creator’s gameplay trailer](https://x.com/earthtojake/status/2131870709098107222).
